@@ -1,0 +1,82 @@
+.logs-page {
+  padding: 20px;
+  font-family: Arial;
+}
+
+/* TABS */
+.top-tabs {
+  display: flex;
+  gap: 25px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.top-tabs .active {
+  border-bottom: 3px solid orange;
+}
+
+/* TITLE */
+.sub-title {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+/* ACTION BAR */
+.action-bar {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.entries {
+  margin-top: 5px;
+}
+
+.right button {
+  margin-left: 8px;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+/* SEARCH */
+.search-bar {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #eee;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+/* PAGINATION */
+.pagination {
+  margin-top: 10px;
+  text-align: right;
+}
+
+.pagination span {
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.pagination .active {
+  background: #007bff;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 4px;
+}

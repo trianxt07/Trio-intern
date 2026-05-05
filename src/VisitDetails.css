@@ -1,0 +1,262 @@
+/* ===== PROCEDURE LEVEL ===== */
+.procedure-bar {
+  display: flex;
+  align-items: center;
+  background-color: #f2b36a;
+  color: #fff;
+  padding: 14px 16px;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+.check-icon {
+  margin-right: 12px;
+  font-weight: bold;
+}
+
+.procedure-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.procedure-plus {
+  margin-left: auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px dotted #fff;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.procedure-bar:hover .procedure-plus {
+  display: flex;
+}
+
+/* ===== QUESTION LEVEL ===== */
+.procedure-content {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+.question-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eef1f5;
+  padding: 14px;
+  border-radius: 4px;
+  position: relative;
+}
+
+.question-value {
+  margin-top: 6px;
+}
+
+.audit {
+  font-size: 12px;
+  color: #666;
+}
+
+.audit-link {
+  color: #1a73e8;
+  font-size: 13px;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+/* QUESTION LEVEL + ICON */
+.question-plus {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  background: white;
+}
+
+/* SHOW + ONLY ON HOVER (CRIO STYLE) */
+.question-row:hover .question-plus {
+  display: flex;
+}
+/* ===== BOX 3: PROGRESS NOTES ===== */
+.progress-notes-card {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.progress-header {
+  background: #f2b36a;
+  color: white;
+  padding: 10px 14px;
+  font-weight: bold;
+}
+
+.progress-body {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  position: relative;
+}
+
+.progress-icon {
+  font-size: 24px;
+  margin-right: 12px;
+}
+
+.progress-text {
+  font-size: 14px;
+}
+
+/* PLUS ICON (PROGRESS NOTES) */
+.progress-plus {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: white;
+  font-size: 16px;
+}
+
+/* SHOW + ON HOVER */
+.progress-notes-card:hover .progress-plus {
+  display: flex;
+}
+/* ===== BOX 4: DOCUMENT HEADER ===== */
+.document-card {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-top: 24px;
+  padding: 16px;
+  position: relative;
+}
+
+.document-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #e67e22;
+  margin-bottom: 12px;
+}
+
+.document-meta {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 20px;
+  font-size: 14px;
+}
+
+.document-comments {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* DOCUMENT LEVEL + */
+.document-plus {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: white;
+  font-size: 16px;
+}
+
+/* SHOW + ON HOVER */
+.document-card:hover .document-plus {
+  display: flex;
+}
+/* DOCUMENT HEADER FIX */
+.document-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin-top: 20px;
+  background: #fff;
+}
+
+.document-title {
+  color: #f57c00;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* 🔥 THIS WAS THE PROBLEM */
+.document-meta {
+  display: block;              /* force visibility */
+  color: #000;                 /* ensure readable */
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.document-meta div {
+  margin-bottom: 6px;
+}
+
+.document-comments {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/* =========================
+   DOCUMENT META (4C FIX)
+   ========================= */
+
+.document-meta {
+  margin: 12px 0;
+  font-size: 14px;
+  color: #000;
+}
+
+.document-meta div {
+  margin-bottom: 6px;
+}
+.inline-comment {
+  display: flex;
+  gap: 12px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background: #ccc;
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blue-tick {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  background: #1a73e8;
+  color: white;
+  font-size: 10px;
+  border-radius: 50%;
+  padding: 2px;
+}

@@ -1,0 +1,54 @@
+.visit {
+  padding: 20px;
+  background: #f4f6f8;
+}
+
+/* ORANGE BAR */
+.procedure-bar {
+  background: #f4a64f;
+  color: #fff;
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* QUESTION */
+.question-row {
+  background: #eef0f3;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* PROGRESS */
+.progress-card {
+  background: #fff;
+  padding: 14px;
+  margin-top: 18px;
+  position: relative;
+}
+
+/* + BUTTON */
+.circle-plus {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background: #fff;
+  color: #f4a64f;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.bottom-left {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+}
+
+.value {
+  font-size: 13px;
+  color: #666;
+}
+
